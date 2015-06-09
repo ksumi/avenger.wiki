@@ -19,5 +19,7 @@
 ![](http://a2.qpic.cn/psb?/V11ECapf0MGBcx/cIduQCAXlV87ijjmo0HJAliMYy43iWlWffnUs8cEhUE!/b/dBYAAAAAAAAA&bo=sgJAAQAAAAABB9E!&rf=viewer_4)
 ### 4.2购书过程状态图
 ![](http://a2.qpic.cn/psb?/V11ECapf0MGBcx/MY1hJt3cVZ8kpeGjtQv94wlcN*U5FMvuWqrl985BgC8!/b/dCgAAAAAAAAA&bo=lAIiAQAAAAABB5U!&rf=viewer_4)
+##5.序列图
+![](http://a3.qpic.cn/psb?/V11ECapf0MGBcx/BYXnTmRF1vmVtJS8yQQa8Roy.K4ziSFCmFHHiEGPl70!/b/dCAAAAAAAAAA&bo=.gKAAgAAAAAFB14!&rf=viewer_4)
 
 
